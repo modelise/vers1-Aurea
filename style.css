@@ -1,0 +1,465 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sail&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,716&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FFF5E0;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 18px;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+}
+
+Html{
+	scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+}
+
+
+/*-----------header---------*/
+header{
+    display: flex;
+    flex-direction: column;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 2em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    background-color: #FFF5E0;
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+}
+header nav .logo{
+    width: 59px;
+    height: 59px;
+}
+header nav .icone-humberger{
+    width: 30px;
+    height: 25px;
+    margin-top: 15px;
+}
+header .nav-Link{
+    position: absolute;
+    height: 0;
+    width: 230px;
+    top: 80px;
+    right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+     background: rgba(255, 255, 255, 0.4); 
+    overflow: hidden;
+    transition: height 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: fixed;
+    z-index: 1000;
+}
+header .nav-Link.open { 
+    height: 250px;
+}
+header .nav-Link ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+}
+header .nav-Link ul li{
+    list-style: none;
+}
+header .nav-Link ul li a{
+    text-decoration: none;
+    color: black;
+}
+header .images{
+    margin-top: 50px;
+    width: 100%;
+}
+header .images .image-acceuil{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/*-----------main---------*/
+main{
+    position: relative;
+}
+main .block-main-titre{
+    scroll-margin-top: 80px;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    background-color: #FCDD58;
+    border-radius: 10px;
+    width: 90%;
+    transform: translate(-50%);
+    padding: 1em;
+}
+main .block-main-titre .main-titre{
+    text-align: center;     
+    font-family: "Sail", system-ui;
+  font-weight: 500;
+  font-style: normal;
+    font-size: 2em;
+}
+main .block-description-main-titre{
+    width: 100%;
+    height: auto;
+    padding-top: 180px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+main .description1-main-titre{
+    text-align: center;
+}
+main .description2-main-titre{
+    text-align: center;
+}
+main .blocks-notreMission{
+    scroll-margin-top: 80px;
+    padding: 25px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    
+}
+main .blocks-notreMission .block-notreMission{
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+main .blocks-notreMission .block-notreMission .titre--notreMission{
+    font-family: "Sail", system-ui;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 34px;
+    
+}
+main .blocks-notreMission .block-bonneOffre{
+    scroll-margin-top: 80px;
+    padding: 40px 5px;
+    display: block;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFF;
+    width: 100%; 
+    
+}
+main .blocks-notreMission .block-bonneOffre .titre-bonnOffre{
+    font-size: 24px;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme .titre-bonneOffre-homme-femme{
+    display: flex;
+    padding-left: 10px;
+    gap: 20px;
+
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme .titre-bonneOffre-homme-femme .titre-idSexe-bonneOffre a{
+    text-decoration: none;
+    font-weight: 300;
+    color: #000;
+    padding: 5px 20px;
+    border: 2px #f8cf18 solid;
+    border-radius: 20px;
+    font-size: 18px;
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme .cartes-bonneOffre-homme-femme{
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 10px;
+    padding: 20px 0px;
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme .cartes-bonneOffre-homme-femme .carte{
+    width: 200px;
+    height: 300px;
+    flex-shrink: 0;
+    
+
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme .cartes-bonneOffre-homme-femme .carte a{
+    display: block;
+}
+main .blocks-notreMission .block-bonneOffre .block-bonneOffre-homme-femme .cartes-bonneOffre-homme-femme .carte a .img-carte{
+    width: 100%;
+    height: auto;
+}
+main .block-ExplicationService{
+    scroll-margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 10px;
+    gap: 30px;
+
+}
+main .block-ExplicationService .titre-ExplicationService{
+    padding-top: 20px;
+    font-family: "Sail", system-ui;
+  font-weight: 500;
+  font-style: normal;
+    font-size: 34px;
+}
+main .block-ExplicationService .description-ExplicationService{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+main .block-ExplicationService .description-ExplicationService .dl-ExplicationService{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+main .block-ExplicationService .description-ExplicationService .dl-ExplicationService div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .block-ExplicationService .description-ExplicationService .dl-ExplicationService div dt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+main .block-ExplicationService .description-ExplicationService .dl-ExplicationService div dt img{
+    width: 100px;
+    border-radius: 50%;
+    
+}
+main .block-avisCliens{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 10px;
+    scroll-margin-top: 80px;
+}
+main .block-avisCliens .avisCliens{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+main .block-avisCliens .avisCliens .titre-avisCliens{
+    font-family: "Sail", system-ui;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 34px;   
+    padding-top: 20px;
+    text-align: center;
+}
+main .block-avisCliens .avisCliens .descriptiocn-avisCliens{
+    text-align: center;
+}
+main .block-cartes{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #FFF;
+    padding: 20px 10px;
+    width: 400px;
+}
+main .block-cartes .arrow{
+    
+    z-index: 10;
+    cursor: pointer;
+}
+main .block-cartes .cartes{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    width: 100%;
+}
+main .block-cartes .cartes .carte{
+    font-size: 16px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    min-width: 250px;   
+    background-color: #FFF5E0;
+    padding: 20px;
+}
+main .block-cartes .cartes .carte .etoile{
+    display: flex;
+    gap: 2px;
+}
+main .block-cartes .cartes .carte .etoile img{
+    width: 24px;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color:  #FFECC7;
+    padding: 30px 10px;
+    font-size: 16px;
+}
+footer .block-contactezNous{
+    scroll-margin-top: 80px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     text-align: center;
+     background-color: #FFF;
+     padding: 20px 10px;
+     border-radius: 20px;
+     gap: 15px;
+     width: 90%;
+}
+
+footer .block-contactezNous .titre-contactezNous{
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 716;
+  font-style: italic;
+  font-size: 18px;
+}
+footer .block-contactezNous contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+footer .block-contactezNous contact .block-contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+}
+footer .block-contactezNous contact .block-contact a{
+    text-decoration: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+    color: #333;
+    background-color: #FFECC7;
+}
+footer .block-lienUtiles{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #FFF;
+    padding: 20px 10px;
+    border-radius: 20px;
+    gap: 15px;
+    width: 90%;
+}
+footer .block-lienUtiles .titre-lienUtiles{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 716;
+    font-style: italic;
+    font-size: 18px;
+}
+footer .block-lienUtiles .liens{
+    display: flex;
+    gap: 20px;
+}
+footer .block-lienUtiles .liens a{
+    text-decoration: none;
+}
+footer .block-NotreCommunaute{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #FFF;
+    padding: 20px 10px;
+    border-radius: 20px;
+    gap: 15px;
+    width: 90%;
+}
+footer .block-NotreCommunaute .titre-NotreCommunaute{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 716;
+    font-style: italic;
+    font-size: 18px;
+}
+footer .block-NotreCommunaute a{
+    text-decoration: none;
+    color: #000;
+    display: block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 2px #f8cf18 solid;
+}
+footer .bar{
+    width: 70%;
+    height: 2px;
+    background-color: #333;
+}
+footer .block-lienNavigation{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+footer .block-lienNavigation .titre-lienNavigation{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 716;
+    font-style: italic;
+    font-size: 18px;
+}
+footer .block-lienNavigation ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer .block-lienNavigation ul li{
+    list-style: none;
+}
+footer .block-lienNavigation ul li a{
+    text-decoration: none;
+    color: #000;
+}
